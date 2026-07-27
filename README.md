@@ -37,16 +37,18 @@ Raw CSV → Snowflake Stage → BRONZE_HOTEL_BOOKING (raw, typed as strings)
 
 ```
 .
-├── README.md                  # This file
-├── BRD                        # Business Requirements Document
-├── ARCHITECTURE.png           # Architecture diagram & explanation
+├── README.md                           # This file
+├── BRD                                 # Business Requirements Document
+├── ARCHITECTURE.png                    # Architecture diagram & explanation
 ├── data/
-│   └── hotel_bookings_raw.csv # Sample raw source data
+│   └── hotel_bookings_raw.csv          # Sample raw source data
+├── output/
+│   └── hotel_dashboard-snowflake.pdf   # streamlit dashboard output
 ├── sql/
-│   ├── Processing.sql         # Bronze → Silver → Gold pipeline
-│   └── Dashboard.sql          # Reference queries used by the dashboard
+│   ├── Processing.sql                  # Bronze → Silver → Gold pipeline
+│   └── Dashboard.sql                   # Reference queries used by the dashboard
 └── streamlit/
-    └── streamlit_app.py       # Streamlit in Snowflake dashboard app
+    └── streamlit_app.py                # Streamlit in Snowflake dashboard app
 ```
 
 ## 🗄️ Data Pipeline (`sql/Processing.sql`)
